@@ -424,6 +424,8 @@ tr:last-child td{border-bottom:0}
 .av-video-card h3{padding:16px 18px 0;margin:0 0 12px}
 .av-video-wrap{position:relative;margin:0 18px 18px;border-radius:14px;overflow:hidden;background:#0b1310}
 .av-video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
+.yt-wrap{position:relative;width:100%;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;background:#000;box-shadow:var(--shadow)}
+.yt-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .av-badge{position:absolute;top:14px;left:14px;z-index:2;background:var(--sun);color:#14231b;font:700 .85rem/1 var(--f-body);padding:6px 12px;border-radius:999px}
 .ebook-media{margin-top:28px}
 .ebook-media h2{font:800 1.1rem/1.2 var(--f-display);margin:0 0 4px;color:var(--brand)}
@@ -1264,7 +1266,7 @@ tr:last-child td{border-bottom:0}
 <!-- VIDEO -->
 <section class="view" id="v-video">
   <h1 class="page-title">Video tutorial</h1>
-  <p class="lead">Guion de un tutorial breve para que estudiantes y docentes se ubiquen en el curso de Google Classroom. Sirve también para la jornada de inducción de la primera sesión.</p>
+  <p class="lead">Un recorrido guiado por el portafolio, narrado por Vanesa Sofía Timaná Hurtado: qué hay en cada página, para qué sirve cada botón y cuál es el propósito del proyecto.</p>
   <figure class="scene" aria-label="Una claqueta y un celular reproduciendo el tutorial"><svg viewBox="0 0 960 280" role="img" aria-label="Una claqueta y un celular reproduciendo el tutorial" focusable="false" preserveAspectRatio="xMidYMid meet"><rect width="960" height="280" fill="var(--sc-sky)"/><circle cx="860" cy="58" r="30" fill="var(--sun)" opacity=".85" class="tw"/><path d="M0 220 C 140 170 260 200 380 185 S 620 150 760 190 S 900 175 960 185 V280 H0Z" fill="var(--sc-hill2)"/><path d="M0 245 C 160 215 300 240 460 228 S 760 205 960 232 V280 H0Z" fill="var(--sc-hill)"/>
 <g class="fl"><rect x="180" y="110" width="170" height="110" rx="10" fill="var(--sc-dev)"/>
 <g class="clap" style="transform-origin:180px 110px"><path d="M180 82 H350 V108 H180Z" fill="var(--paper)"/>
@@ -1274,20 +1276,25 @@ tr:last-child td{border-bottom:0}
 <circle cx="620" cy="150" r="26" fill="var(--sun)"/><path d="M610 136 L638 150 L610 164Z" fill="var(--sc-dev)"/></g>
 <rect x="420" y="232" width="380" height="10" rx="5" fill="var(--paper)" opacity=".7"/><rect x="420" y="232" width="150" height="10" rx="5" fill="var(--coral)" class="grow"/>
 <g class="tw" transform="translate(440 80) scale(1.1)"><path d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z" fill="var(--sun)"/></g><g class="tw2" transform="translate(800 110) scale(0.8)"><path d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z" fill="var(--sun)"/></g><g class="fl"><path transform="translate(110 90) rotate(20)" d="M0 0 C 10 -14 26 -14 34 0 C 26 14 10 14 0 0Z" fill="var(--leaf2)"/></g></svg><figcaption class="scene-tag">Parada 3 · Video tutorial</figcaption></figure>
-  <div class="video" role="img" aria-label="Espacio reservado para el video tutorial">
-    <div><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="#fff" stroke-width="3"/><path d="M26 20l20 12-20 12z" fill="#fff"/></svg><p style="margin-top:8px">Video tutorial en producción</p></div>
+  <div class="yt-wrap">
+    <iframe src="https://www.youtube-nocookie.com/embed/xF8LIl6qIow" title="Video tutorial del portafolio Ciencias Naturales con Google Classroom" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
   </div>
-  <div class="tbl" style="margin-top:18px"><table>
-    <thead><tr><th>Escena</th><th>Contenido</th><th>Duración</th></tr></thead>
+  <p style="margin-top:12px"><a class="btn alt" href="https://youtu.be/xF8LIl6qIow" target="_blank" rel="noopener">Ver el video en YouTube</a></p>
+  <h2 style="font-size:1.4rem;margin-top:28px">Qué encontrarás en el video</h2>
+  <div class="tbl" style="margin-top:14px"><table>
+    <thead><tr><th>Escena</th><th>Contenido</th></tr></thead>
     <tbody>
-      <tr><td>1. Bienvenida</td><td>Presentación del proyecto y del objetivo del curso.</td><td>20 s</td></tr>
-      <tr><td>2. Ingreso</td><td>Cómo entrar a Google Classroom y unirse con el código de clase.</td><td>40 s</td></tr>
-      <tr><td>3. Recorrido</td><td>Tablón, trabajo de clase, personas y calificaciones.</td><td>60 s</td></tr>
-      <tr><td>4. Actividades</td><td>Abrir una tarea, adjuntar evidencia y entregar.</td><td>60 s</td></tr>
-      <tr><td>5. Retroalimentación</td><td>Ver comentarios y rúbrica del docente.</td><td>30 s</td></tr>
-      <tr><td>6. Pactos de aula digital</td><td>Respeto en los foros, plazos de entrega, protección de datos y uso responsable.</td><td>30 s</td></tr>
+      <tr><td>1. Bienvenida</td><td>Presentación del portafolio y del trabajo de grado.</td></tr>
+      <tr><td>2. Inicio y menú</td><td>La barra superior, el menú de cuatro secciones y los botones de la página de inicio.</td></tr>
+      <tr><td>3. La ruta</td><td>Las cuatro paradas y los botones «Anterior» y «Siguiente».</td></tr>
+      <tr><td>4. Identificando</td><td>Los dos avatares y el póster digital.</td></tr>
+      <tr><td>5. Referenciando</td><td>El e-book, el video de innovación educativa y el podcast.</td></tr>
+      <tr><td>6. La unidad y la metodología</td><td>«El Misterio Clínico», el enfoque mixto, la investigación-acción pedagógica, las cinco fases y los instrumentos.</td></tr>
+      <tr><td>7. Diseño instruccional y producto final</td><td>Los cuatro momentos del ABP, los materiales para descargar y el ingreso al curso de Google Classroom.</td></tr>
+      <tr><td>8. Créditos</td><td>Referencias, agradecimientos, licencia y mapa de navegación.</td></tr>
+      <tr><td>9. Impacto</td><td>Los beneficios para estudiantes, docentes y colegios rurales.</td></tr>
+      <tr><td>10. Cierre</td><td>Invitación a recorrer el portafolio.</td></tr>
     </tbody></table></div>
-  <div class="todo" style="margin-top:16px">Enlace del video (YouTube o Drive): por definir.</div>
 </section>
 
 <!-- REFERENCIAS -->
